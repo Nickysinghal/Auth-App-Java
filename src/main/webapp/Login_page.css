@@ -1,0 +1,50 @@
+@charset "UTF-8";
+
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+
+body{
+    margin-top:50px;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:30px;
+    background-color: rgb(244, 248, 250);
+}
+
+form label,input{
+    padding: 5px;
+    margin: 3px;
+    border: none;
+    border-radius: 3px;
+    height: 25px;
+    font-size: 15px;
+}
+
+form{
+    padding: 10px;
+    margin: 3px;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(196, 244, 248);
+    border: 2px solid rgb(109, 169, 237);
+    border-radius: 5px;
+}
+form button{
+    width:50%;
+    height: 40px;
+    padding: 3px;
+    margin-left: 25% ;
+    background-color: rgb(109, 169, 237);
+    border:none;
+    border-radius: 5px;
+    font-size: 20px;
+}
+
+
